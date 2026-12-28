@@ -51,6 +51,14 @@ Before you begin, ensure you have met the following requirements:
 
 ## Getting ghpm
 
+### 🍺 Homebrew (macOS arm64 & Linux)
+
+```bash
+brew install 2KAbhishek/tap/ghpm
+```
+
+### 🛠️ From Source
+
 To install ghpm, follow these steps:
 
 ```bash
